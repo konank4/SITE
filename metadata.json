@@ -1,0 +1,6 @@
+{
+  "name": "ARYVOK - Expertise IT & Solutions Numériques",
+  "description": "Plateforme officielle ARYVOK: Transformation digitale, solutions logicielles, sécurité, cloud et formations en Côte d'Ivoire.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
